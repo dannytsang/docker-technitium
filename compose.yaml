@@ -1,5 +1,5 @@
 services:
-  technitium-secondary:
+  technitium:
     container_name: technitium
     hostname: technitium
     image: docker.io/technitium/dns-server:latest
